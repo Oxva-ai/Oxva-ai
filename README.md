@@ -1,15 +1,15 @@
 ## Dillon Boys
 
-IT support, infrastructure, AI and automation. North East England.
+I build things with AI. North East England.
 
-I've worked in IT support for three years, on a service desk, at Level 2 and deskside. Two of those years were spent supporting live network systems for the rail industry.
-
-I'm not a traditional developer. AI coding agents write the code on my projects, and I plan, direct and check the work.
+AI coding agents write the code on my projects. I decide what gets built, check the work and choose what goes in. I've also worked in IT support for three years, two of them on live network systems for the rail industry.
 
 **Projects**
-- [ArcaneHex](https://oxva.dev/projects/arcanehex/): an eight-player strategy game for Windows, written in C#.
-- [Home server](https://oxva.dev/projects/home-server/): 18 Docker containers, with monitoring and tested backups.
+- [Oxva Nexus](https://oxva.dev/nexus/): my system for giving jobs to AI, checking the work and keeping the final say. Still in development.
+- [ArcaneHex](https://oxva.dev/projects/arcanehex/): an eight-player strategy game for Windows. In development.
+- [Home server](https://oxva.dev/projects/home-server/): 17 containers for 13 apps, with monitoring and tested backups.
+- [EasyEarns](https://oxva.dev/projects/easyearns/): a referral code website I ran with a co-owner. Closed in July 2026.
 
-**Available to start immediately**, on-site, hybrid or remote.
+I'm looking for AI automation, junior AI and IT support roles. **Available to start immediately**, on-site, hybrid or remote.
 
 [oxva.dev](https://oxva.dev) · [LinkedIn](https://www.linkedin.com/in/dillon-boys/) · hello@oxva.dev
